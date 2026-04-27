@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Forms...</h1>
+    <form>
+    <label for="s">Name:</label>
+    <input name="username" id="s" type="text" placeholder="Enter your Name" required minlength="3" maxlength="10">
+    <br>
+    <br>
+    <label for="a">Email:</label>
+    <input name="email" id="a" type="email" placeholder="Enter your Email">
+    <br>
+    <br>
+    <label for="b">Password:</label>
+    <input name="password" id="b" type="password" placeholder="Enter your Password" required>
+    <br>
+    <br>
+    <label for="c">Age:</label>
+    <input name="age" id="c" type="number" placeholder="Enter your Age" max="25" min="1">
+    <br><br>
+
+    <label for="d">Date of birth: </label>
+    <input name="dob" id="d" type="date" placeholder="Enter your date of birth" min="1-1-2000" max="31-12-2002">
+    <br><br>
+    
+
+    <label for="e">Preferred Time: </label>
+    <input name="timing" id="e" type="time" placeholder="Enter time here">
+    <br><br>
+    <label for="f">CV: </label>
+    <input name="cv" id="f" type="file" multiple>
+    <br><br>
+
+    <label for="g">Experience: </label>
+    <input name="exp" id="g" type="range">
+    <br><br>
+
+    <label>Gender: </label>
+    <input name="gender" type="radio" value="male">Male
+    <input name="gender" type="radio" value="female">Female
+    <input name="gender" type="radio" value="other">Other
+    <br><br>
+
+    <label for="">Hobbies:</label>
+    <input type="checkbox" name="Hobbies" value="playing">Playing
+    <input type="checkbox" name="Hobbies" value="reading">Reading
+    <input type="checkbox" name="Hobbies" value="dancing">Dancing
+
+    <br><br>
+
+    <label for="">City: </label>
+    <br><br>
+    <select name="City">
+        <option   value="no city selected" selected>select</option>
+        <option value="agra" >Agra</option>
+        <option value="delhi" >Delhi</option>
+        <option value="Vizag" >Vizag</option>
+    </select>
+    <br><br>
+
+    <label for="">Location</label>
+    <input list="City" type="text">
+    <datalist id="City">
+        <option value="Hyderabad">Hyderabad</option>
+        <option value="Chennai">Chennai</option>
+        <option value="Vizag">Vizag</option>
+    </datalist>
+
+    <br><br>
+    <label for="country">Nationality: </label>
+    <input id="country" type="text" value="Indian" readonly>
+    <br><br>
+
+    <label for="Referal Code">Referal Code: </label>
+    <input id="Referal Code" type="text" value="HAR-2004" disabled>
+    <br><br>
+
+    <select>
+        <optgroup label="frontend"></optgroup>
+        <option value="">HTML</option>
+        <option value="">CSS</option>
+        <optgroup label="backend">
+            <option value="">Java</option>
+        <option value="">Node Js</option>
+        </optgroup>
+    </select>
+
+    <button>Submit</button>
+    </form>
+    
+</body>
+</html>

@@ -1,0 +1,30 @@
+dt{
+    color: red;
+}
+dd{
+    color: brown;
+    background-color: beige;
+}
+legend{
+    color: blue;
+    background-color: lightblue;
+}
+label{
+    color: green;
+    background-color: lightgreen;
+}
+input{
+    color: purple;
+    background-color: lavender;
+}
+fieldset{
+    
+    background-color: lightyellow;
+}
+button{
+    color: white;
+    background-color: black;
+}
+form{
+    text-align: center;
+}

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Form</title>
+
+<style>
+body {
+    background-color: #d8efe2;
+    font-family: Arial, sans-serif;
+}
+
+#container {
+    width: 520px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+
+.row-flex {
+    display: flex;
+    gap: 25px;
+}
+
+.field {
+    flex: 1;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-top: 5px;
+}
+
+
+.query-box {
+    display: flex;
+    gap: 15px;
+    margin-top: 5px;
+}
+
+.query-option {
+    flex: 1;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.query-option input {
+    margin-right: 8px;
+    width: auto;
+}
+
+textarea {
+    height: 90px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #1f6f5c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #185a49;
+}
+
+.consent label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.consent input {
+    width: auto;
+}
+</style>
+
+</head>
+<body>
+
+<div id="container">
+<form>
+
+<h2>Contact Us</h2>
+
+
+<div class="row-flex">
+    <div class="field">
+        <label>First Name *</label>
+        <input type="text" required>
+    </div>
+
+    <div class="field">
+        <label>Last Name *</label>
+        <input type="text" required>
+    </div>
+</div>
+
+
+<div class="row">
+    <label>Email Address *</label>
+    <input type="email" required>
+</div>
+
+
+<div class="row">
+    <label>Query Type *</label>
+    <div class="query-box">
+        <label class="query-option">
+            <input type="radio" name="query" required>
+            General Enquiry
+        </label>
+
+        <label class="query-option">
+            <input type="radio" name="query">
+            Support Request
+        </label>
+    </div>
+</div>
+
+
+<div class="row">
+    <label>Message *</label>
+    <textarea required></textarea>
+</div>
+
+
+<div class="row consent">
+    <label>
+        <input type="checkbox" required>
+        I consent to being contacted by the team *
+    </label>
+</div>
+
+
+<button type="submit">Submit</button>
+
+</form>
+</div>
+
+</body>
+</html>

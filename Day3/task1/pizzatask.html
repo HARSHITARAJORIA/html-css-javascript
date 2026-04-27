@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h3{
+            background-color: yellow;
+        }
+        img{
+            width: 100px;
+            height: 100px;
+        }
+        #butt{
+            text-align: center;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <h3>🍕Pizza mania🍕</h3>
+    
+    <form action="">
+    <fieldset>
+        <legend><h1>🍕Pizza Order Here🍕</h1></legend>
+        <table>
+
+    <tr>
+        <td> <label for="firstName">First Name:</label></td>
+        <td><input type="text" id="firstName" placeholder="First Name"></td>
+    </tr>
+    <tr>
+        <td><label for="lastName">Last Name:</label></td>
+        <td><input type="text" id="lastName" placeholder="Last Name"></td>
+    </tr>
+    <tr>
+        <td><label for="email">Email:</label></td>
+        <td><input type="email" id="email" placeholder="abc@example.com"></td>
+    </tr>
+    <tr>
+        <td><label for="phone">Contact:</label></td>
+        <td><input type="number" id="phone" placeholder="Ex-1234567890"></td>
+    </tr>
+    <tr>
+        <td><label for="date">Preferred Delivery Date:</label></td>
+        <td><input type="date" id="date" ></td>
+    </tr>
+    <tr>
+        <td colspan="2">Size:</td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            Small <input type="radio" name="size" id="small">
+            Medium <input type="radio" name="size" id="medium">
+            Large <input type="radio" name="size" id="large">
+        </td>
+
+    </tr>
+    <tr>
+        <td><mark>Outlet:</mark></td>
+        <td>
+            <select name="outlet" id="">
+                <option value="dominos">Dominos</option>
+                <option value="pizza hut">Pizza Hut</option>
+                <option value="papa johns">Papa Johns</option>
+            </select>
+    </tr>
+    <tr>
+
+    </tr>
+    <tr>
+        <td colspan="2">
+            Menu <i class="fa-solid fa-arrow-down"></i>
+
+        </td>
+    </tr>
+    <tr>
+        <td><img src="pizza1.jpeg" alt=""></td>
+        <td> <input type="checkbox">Hawaiian(150.00 <del>170.00)</del></td>
+        <td>
+            <select name="quantity" id="">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            </select>
+
+        </td>
+    </tr>
+    <tr>
+        <td><img src="pizza2.jpeg" alt=""></td>
+        <td> <input type="checkbox">Pepperoni(180.00 <del>210.00)</del></td>
+        <td>
+            <select name="quantity" id="">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            </select>
+            
+        </td>
+    </tr>
+    <tr>
+        <td><img src="pizza3.jpeg" alt=""></td>
+        <td> <input type="checkbox">Veggie(130.00 <del>160.00)</del></td>
+        <td>
+            <select name="quantity" id="">
+            <option >1</option>
+            <option >2</option>
+            <option >3</option>
+            </select>
+            
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">Extra Details:
+            <i class="fa-solid fa-arrow-down"></i>
+
+
+        </td>
+    </tr>
+    <tr>
+        <td><i class="fa-solid fa-credit-card"></i></td>
+        <td>Credit Card:</td>
+        <td><input type="number" placeholder="1234-5678-9123-1111"></td>
+        <td><button>Verify Card</button></td>
+    </tr>
+    <tr>
+        <td><i class="fa-solid fa-location-dot"></i></td>
+        <td>Pin:</td>
+        <td><input type="number" placeholder="421604"></td>
+    </tr>
+    <tr>
+        <td><i class="fa-solid fa-location-crosshairs"></i></td>
+        <td><mark>Upload photo for discount:</mark></td>
+        <td><input type="file"></td>
+    </tr>
+    <tr>
+        <td><i class="fa-solid fa-note-sticky"></i></td>
+        <td><mark>Additional Note:</mark></td>
+        <td>
+            <textarea name="" id="" cols="30" rows="5" placeholder="Any additional note for the delivery person?"></textarea>
+        </td>
+    </tr>
+    <tr>
+        <td><i class="fa-solid fa-star"></i></td>
+        <td><mark>Rating:</mark></td>
+        <td>
+            <input type="range">
+        </td>
+    </tr>
+
+    <tr>
+        <td id="butt" colspan="4">
+            <button>Submit Order</button>
+        </td>
+    </tr>
+
+
+
+   
+    
+</table>
+</fieldset>
+</form>
+
+</body>
+</html>

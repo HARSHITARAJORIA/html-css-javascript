@@ -1,0 +1,69 @@
+/* #id-selector, .class-selector, h1 {
+    background-color: sandybrown;
+}
+
+*{
+    font-family: 'Courier New', Courier, monospace;
+} */
+
+/* div h1{
+    background-color: lightcoral;
+} */
+
+/* div > h1{
+    background-color: lightcoral;
+} */
+
+/* div ~p{
+    background-color: lightcoral;
+} */
+
+h1::selection{
+    background-color: lightcoral;
+    color: white;
+}
+p::first-line{
+    background-color: bisque;
+    color: coral;
+}
+h2::first-letter{
+   
+    color: lightblue;
+    font-size: 40px;
+}
+h2::before{
+    content: "🥹";
+
+}
+h2::after{
+    content: "😘";
+
+}
+
+li::marker{
+    content: "💕";
+}
+/* input::placeholder{
+    background-color: rgb(241, 241, 165);
+    
+} */
+
+a:link{
+    color:orange;
+    background-color: black;
+}
+a:visited{
+    color: lightblue;
+    background-color: black;
+}
+a:active{
+    color: lightgreen;
+    background-color: black;
+}
+input:focus{
+    background-color: lightyellow;
+}
+button:hover{
+    background-color: lightcoral;
+    color: white;
+}

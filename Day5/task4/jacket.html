@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #navbar{
+            display: flex;
+            height: 50px;
+            margin-top: 50px;
+            
+            
+        }
+        #jacket{
+            flex-grow: 1;
+            padding-left: 100px;
+        }
+        #filter{
+            padding-right: 100px;
+        }
+        #sort{
+            padding-right: 200px;
+        }
+        select{
+            border: none;
+        }
+        .box{
+            height:300px;
+            width:200px;
+            
+            text-align: center;
+        }
+        img{
+            height: 200px;
+            width: 150px;
+        }
+        button{
+            border-radius: 5px;
+            border: 1px solid rgb(79, 227, 240);
+        }
+        #main{
+            display: flex;
+            flex-wrap: wrap;
+            margin-left: 100px;
+            gap:20px;
+            margin-top: 50px;
+
+
+        }
+        #sold{
+            color: blue;
+        }
+        .sale{
+            background-color: rgb(21, 21, 93);
+            color: white;
+            height: 20px;
+            width: 50px;
+            border-radius: 5px;
+        }
+
+    </style>
+</head>
+<body>
+    
+    
+        <div id="navbar">
+            <div id="jacket">JACKETS</div>
+            <div id="filter">FILTER BY <br>
+                <select name="" id="">
+                    <option value="">All Jackets</option>
+                </select>
+            </div>
+            <div id="sort">
+                SORT BY<br>
+                <select name="" id="">
+                    <option value="">Featured</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="main">
+            <div class="box">
+                <img src="jack1.jpg" alt="jacket"><br>
+                Haze VArsity <br>
+                $132.96 <br>
+                <button>
+                    BUY NOW
+                </button>
+            </div>
+            <div class="box">
+                <img src="jack2.webp" alt="jacket"><br>
+                Greed Jacket <br>
+                From $161 <br>
+                <button>
+                    BUY NOW
+                </button>
+
+            </div>
+            <div class="box">
+                <img src="jack3.jpeg" alt="jacket"><br>
+                Restricted Pole Cat<br>
+                <b id="sold">SOLD OUT</b>
+
+            </div>
+            <div class="box">
+                <img src="jack4.webp" alt="jacket"><br>
+                Haze VArsity <br>
+                $132.96 <br>
+                <button>
+                    BUY NOW
+                </button>
+
+            </div>
+            <div class="box">
+                <img src="jack5.jpg" alt="jacket"><br>
+                Haze VArsity <br>
+                $132.96 <br>
+                <button>
+                    BUY NOW
+                </button>
+
+            </div>
+            <div class="box">
+                <img src="jack6.jpeg" alt="jacket"><br>
+                Haze VArsity <br>
+                $132.96 <br>
+                <button>
+                    BUY NOW
+                </button>
+
+            </div>
+            <div class="box">
+                <img src="jack7.jpg" alt="jacket"><br>
+                Haze VArsity <br>
+                $132.96 <br>
+                <button>
+                    BUY NOW
+                </button>
+
+            </div>
+            <div class="box">
+                <div class="sale">SALE</div>
+                <img src="jack8.jpg" alt="jacket"><br>
+                Haze VArsity <br>
+                $132.96 <br>
+                <button>
+                    BUY NOW
+                </button>
+
+            </div>
+            <div class="box">
+                <div class="sale">SALE</div>
+                <img src="jack9.jpg" alt="jacket"><br>
+                Haze VArsity <br>
+                $132.96 <br>
+                <button>
+                    BUY NOW
+                </button>
+
+            </div>
+            <div class="box">
+                <div class="sale">SALE</div>
+                <img src="jack10.jpeg" alt="jacket"><br>
+                Haze VArsity <br>
+                $132.96 <br>
+                <button>
+                    BUY NOW
+                </button>
+
+            </div>
+
+        
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        nav{
+            display: flex;
+            border: 2px solid grey;
+            background-color: blue;
+            color: white;
+
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        a{
+            text-decoration: none;
+            color: white;
+        }
+        #menu{
+            
+            flex-grow: 1;
+            display: flex;
+            justify-content: center;
+            padding: 5px;
+            gap:20px;
+        }
+        #logo{
+            padding: 5px;
+        }
+        #login{
+            padding: 5px;
+        }
+        a:hover{
+            background-color: white;
+            color: black;
+        }
+
+    </style>
+</head>
+<body>
+    <nav>
+        <div id="logo">LOGO</div>
+        <div id="menu">
+            <a href="#">HOME</a><a href="#">ABOUT</a><a href="#">CONTACT</a>
+
+        </div>
+        <div id="login">Login</div>
+    </nav>
+</body>
+</html>
