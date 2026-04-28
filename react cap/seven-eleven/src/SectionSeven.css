@@ -1,0 +1,55 @@
+.section-seven {
+  font-family: Arial, sans-serif;
+}
+
+/* Disclaimer */
+.disclaimer {
+  background: #f2f2f2;
+  color: #333;
+  padding: 20px 60px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.disclaimer p {
+  margin-bottom: 10px;
+}
+
+/* Store Locator */
+.store-locator {
+  background: #1f7a55;
+  color: white;
+  padding: 50px 120px;
+  display: flex;
+  justify-content: center;
+  gap:200px;
+  align-items: center;
+  cursor: pointer;
+  
+}
+
+/* Left content */
+.locator-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  border-bottom: 2px solid white;
+}
+
+/* Arrow */
+.arrow {
+  font-size: 22px;
+}
+
+/* Bottom line */
+.store-locator::after {
+  content: "";
+  position: absolute;
+  left: 60px;
+  right: 60px;
+  bottom: 15px;
+  height: 1px;
+  background: rgba(255,255,255,0.5);
+}

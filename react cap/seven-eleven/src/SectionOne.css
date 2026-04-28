@@ -1,0 +1,76 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: black;
+  color: white;
+  padding: 60px 80px;
+  min-height: 80vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Left */
+.hero-left {
+  max-width: 45%;
+}
+
+.hero-left h1 {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero-left p {
+  color: #ccc;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.hero-btn {
+  background: white;
+  color: black;
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: #00ff99;
+}
+
+/* Right */
+.hero-right {
+  position: relative;
+}
+
+.hero-right img {
+ width: 800px;
+  border-radius: 10px;
+}
+
+/* Price Tag */
+.tag {
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  background: #00ff99;
+  color: black;
+  font-weight: bold;
+  padding: 10px 15px;
+  border-radius: 10px;
+}
+
+/* New Tag */
+.new-tag {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: white;
+  color: green;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 5px;
+}

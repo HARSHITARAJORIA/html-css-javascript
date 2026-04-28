@@ -1,0 +1,53 @@
+.section-five {
+  background: black;
+  padding: 40px 80px;
+}
+
+/* Banner */
+.banner {
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* Overlay */
+.overlay {
+    /* display: flex; */
+    /* flex-direction: row; */
+  position: absolute;
+  top: 50%;
+  left: 60px;
+  transform: translateY(-50%);
+}
+
+/* Tag */
+.collection-tag {
+  background: white;
+  color: green;
+  font-weight: bold;
+  padding: 8px 15px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+  display: inline-block;
+}
+
+/* Button */
+.shop-btn {
+  background: #1f7a55;
+  color: white;
+  padding: 14px 30px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.shop-btn:hover {
+  background: #155a3f;
+}

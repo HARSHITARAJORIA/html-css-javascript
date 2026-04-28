@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@tailwindcss/vite": "^4.2.3",
+    "axios": "^1.15.2",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.14.2",
+    "redux": "^5.0.1",
+    "tailwindcss": "^4.2.3"
+  }
+}

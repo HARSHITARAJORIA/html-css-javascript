@@ -1,0 +1,59 @@
+.section-three {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #52B447; /* green background */
+  padding: 60px 80px;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* Left */
+.section-three-left {
+  max-width: 45%;
+}
+
+.section-three-left h2 {
+  font-size: 38px;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.rewards {
+  color: #ffffff;
+}
+
+.section-three-left p {
+  margin: 20px 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.highlight {
+  color: #FFD600;
+  font-size: 42px;
+}
+
+/* Button */
+.learn-btn {
+  background: black;
+  color: white;
+  padding: 14px 30px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.learn-btn:hover {
+  background: #222;
+}
+
+/* Right Image */
+.section-three-right img {
+  width: 650px;
+  max-width: 100%;
+  object-fit: contain;
+}

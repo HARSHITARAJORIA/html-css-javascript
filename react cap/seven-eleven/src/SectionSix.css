@@ -1,0 +1,57 @@
+.section-six {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 60px 40px;
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.section-six h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+/* Row */
+.social-row {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Each Item */
+.social-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.social-item svg {
+  font-size: 80px;
+  transition: 0.3s;
+}
+
+.social-item:hover svg {
+  color: #00ff99;
+}
+
+/* Divider */
+.divider {
+  width: 1px;
+  height: 80px;
+  background: #333;
+}
+
+/* Bottom Text */
+.hiring-text {
+  margin-top: 40px;
+  font-size: 16px;
+}
+
+.hiring-text span {
+  color: #00ff99;
+  cursor: pointer;
+}
